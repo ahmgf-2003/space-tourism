@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="./assets/favicon-32x32.png"
+        />
+        <!-- Render All Elements In The Page Normally -->
+        <link rel="stylesheet" href="Normalize.css" />
+        <!-- My Own Framework -->
+        <link rel="stylesheet" href="Framework.css" />
+        <!-- Main CSS File -->
+        <link rel="stylesheet" href="Master.css" />
+        <title>Frontend Mentor | Space tourism website</title>
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body class="pt-20 crew-page">
+        <header class="flex-between">
+            <div class="logo p-relative pl-15">
+                <img class="f-width" src="assets/shared/logo.svg" alt="Logo" />
+            </div>
+            <span class="icons mr-15"></span>
+            <nav class="trans-5">
+                <ul class="d-flex align-center">
+                    <li class="p-relative link hide-overflow">
+                        <a class="d-flex align-center" href="index.html"
+                            >Home</a
+                        >
+                    </li>
+                    <li class="p-relative link hide-overflow">
+                        <a class="d-flex align-center" href="destination.html"
+                            >Destination</a
+                        >
+                    </li>
+                    <li class="active p-relative link hide-overflow">
+                        <a class="d-flex align-center" href="crew.html">Crew</a>
+                    </li>
+                    <li class="p-relative link hide-overflow">
+                        <a class="d-flex align-center" href="technology.html"
+                            >Technology</a
+                        >
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <section class="container crew">
+            <h2 class="uppercase main-heading">
+                <span class="d-ib mr-10 half-opacity">02</span>
+                Meet your crew
+            </h2>
+            <div class="crew-info flex-between">
+                <div class="detail txt-center-tablet">
+                    <h3
+                        class="job half-opacity uppercase mt-30 font-normal serif-font"
+                    >
+                        Commander
+                    </h3>
+                    <h1 class="mt-10 mb-15 uppercase font-normal serif-font">
+                        Douglas Hurley
+                    </h1>
+                    <p class="lh-1-6 light-blue mb-35">
+                        Douglas Gerald Hurley is an American engineer, former
+                        Marine Corps pilot and former NASA astronaut. He
+                        launched into space for the third time as commander of
+                        Crew Dragon Demo-2.
+                    </p>
+                    <ul class="dots flex-center pt-30 pb-30">
+                        <li
+                            data-id="0"
+                            class="active dot mr-15 trans-3 pointer"
+                        ></li>
+                        <li data-id="1" class="dot mr-15 trans-3 pointer"></li>
+                        <li data-id="2" class="dot mr-15 trans-3 pointer"></li>
+                        <li data-id="3" class="dot mr-15 trans-3 pointer"></li>
+                    </ul>
+                </div>
+                <div class="image">
+                    <img
+                        class="f-width p-relative"
+                        src="assets/crew/image-douglas-hurley.png"
+                        alt="Douglas Hurley"
+                    />
+                </div>
+            </div>
+        </section>
+        <script src="main.js"></script>
+    </body>
+</html>
